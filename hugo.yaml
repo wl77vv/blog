@@ -1,0 +1,32 @@
+baseURL: "https://blog.wl77vv.ccwu.cc"
+title: "Xian's Blog"
+theme: stack
+languageCode: zh-cn
+paginate: 10
+
+menu:
+  main:
+    - identifier: home
+      name: 首页
+      url: /
+      weight: 1
+    - identifier: archives
+      name: 归档
+      url: /archives/
+      weight: 2
+    - identifier: search
+      name: 搜索
+      url: /search/
+      weight: 3
+
+params:
+  description: "个人技术博客"
+  mainSections:
+    - post
+  comments:
+    enabled: true
+    provider: waline
+    waline:
+      serverURL: "https://comments.wl77vv.ccwu.cc"
+      lang: "zh-CN"
+      pageSize: 10
